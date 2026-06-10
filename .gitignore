@@ -1,0 +1,4 @@
+# Token — 절대 커밋하지 않음
+.env
+*.token
+.credentials
